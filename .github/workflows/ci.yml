@@ -22,7 +22,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: ./.github/actions/setup
-      - uses: ZacSweers/kempt@ec612415bbfbf39e3042313682eb4ba3d02cfd8f # main
+      - uses: ZacSweers/kempt@527cfedb040b4835e671730802673d9ac415e76e # main
         with:
           cache: true
   Lint:
