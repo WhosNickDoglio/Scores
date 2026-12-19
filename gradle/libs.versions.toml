@@ -83,7 +83,7 @@ circuitx-android = { module = "com.slack.circuit:circuitx-android", version.ref 
 circuitx-overlays = { module = "com.slack.circuit:circuitx-overlays", version.ref = "circuit" }
 
 serialization = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version = "1.13.0" }
-datetime = { module = "org.jetbrains.kotlinx:kotlinx-datetime", version = "0.8.0-0.6.x-compat" }
+datetime = { module = "org.jetbrains.kotlinx:kotlinx-datetime", version = "0.9.0-0.6.x-compat" }
 immutableCollections = { module = "org.jetbrains.kotlinx:kotlinx-collections-immutable", version = "0.5.2" }
 
 kermit = { module = "co.touchlab:kermit", version = "2.2.1" }
